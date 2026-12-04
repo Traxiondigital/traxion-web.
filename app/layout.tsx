@@ -10,9 +10,14 @@ export async function generateMetadata(): Promise<Metadata> {
     description: 'Agencia de marketing digital especializada en generación de leads para negocios. Sistema automatizado de captación de clientes. O funciona, o no pagas.',
     metadataBase: new URL(baseUrl),
     icons: {
-      icon: '/favicon.svg',
-      shortcut: '/favicon.svg',
+      icon: [
+        { url: '/favicon.ico', sizes: 'any' },
+        { url: '/favicon.png', type: 'image/png' },
+      ],
+      shortcut: '/favicon.ico',
+      apple: '/apple-touch-icon.png',
     },
+    manifest: '/site.webmanifest',
     openGraph: {
       title: 'TRAXION - Agencia de Marketing Digital',
       description: 'Generación de leads predecible para tu negocio. O funciona, o no pagas.',
