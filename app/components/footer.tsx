@@ -49,9 +49,9 @@ export default function Footer() {
               <Image
                 src="/images/logo-traxion.png"
                 alt="TRAXION logo"
-                width={120}
-                height={36}
-                className="h-8 w-auto mb-4"
+                width={480}
+                height={221}
+                className="h-10 w-auto mb-4"
               />
               <p className="text-sm text-gray-500 leading-relaxed">
                 Agencia de marketing digital especializada en generación de leads con Meta Ads, creatividad estratégica y automatización.
