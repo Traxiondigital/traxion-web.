@@ -34,9 +34,9 @@ export default function Header() {
         <a href="#hero" className="flex-shrink-0">
           <Image
             src="/images/logo-traxion.png"
-            alt="TRAXION Marketing Agency logo"
-            width={180}
-            height={50}
+            alt="TRAXION Client Acquisition logo"
+            width={480}
+            height={221}
             className="h-12 sm:h-14 w-auto"
             priority
           />
